@@ -62,11 +62,11 @@ void Draw()
 			{
 				if (score != 0 && score % 10 == rBonus && bScore != score)
 				{
-					std::cout << "I";
+					std::cout << "\033[38;2;255;5;5mI\033[0m";
 					
 				}
 				else
-					std::cout << "i";
+					std::cout << "\033[38;2;255;5;5mi\033[0m";
 			}
 
 
